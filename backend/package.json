@@ -1,0 +1,23 @@
+{
+  "name": "parking-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js + PostgreSQL cho hệ thống bãi đỗ xe nhiều tầng (thay thế Firebase)",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/migrate.js",
+    "admin:create": "node src/createAdmin.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.5",
+    "socket.io": "^4.7.5"
+  }
+}

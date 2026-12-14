@@ -1,0 +1,17 @@
+﻿# Node
+node_modules/
+.env
+*.log
+# PlatformIO / VS Code
+.pio/
+.vscode/
+# KiCad
+*.kicad_prl
+*-backups/
+.history/
+.mcp-backups/
+fp-info-cache
+~*.lck
+# He dieu hanh
+Thumbs.db
+.DS_Store

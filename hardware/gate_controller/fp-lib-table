@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "parking_modules")(type "KiCad")(uri "D:/parking/hardware/parking_modules.pretty")(options "")(descr ""))
+)

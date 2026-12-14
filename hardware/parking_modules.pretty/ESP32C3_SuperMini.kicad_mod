@@ -1,0 +1,179 @@
+(footprint "ESP32C3_SuperMini"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Socket for ESP32-C3 Super Mini (2x8, 2.54mm pitch, 15.24mm row spacing). Pads 1-8 = 5V,GND,3V3,IO4,IO3,IO2,IO1,IO0; pads 9-16 = IO5..IO10,IO20,IO21. USB end at top. Verify against your board before soldering.")
+
+  (property "Reference" "REF**" (at 7.62 -2.5 0)
+    (layer "F.SilkS")
+    (uuid "4139b177-2e99-4f8b-abdc-0f84145aaaaf")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "ESP32C3_SuperMini" (at 7.62 9 0)
+    (layer "F.Fab")
+    (uuid "7251fdd0-0779-4eb6-8c06-24515c84e727")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "1223a69a-fcdf-44f9-99b9-c4a8e9e881e3")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -2 -4.5)
+    (end 17.24 20)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "f48e526d-9dec-458a-9964-57340dcfaf3d")
+  )
+
+  (fp_rect
+    (start -1.6 -4)
+    (end 16.84 19.5)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "06ed3d2d-e5e1-49b9-9c61-1d37d0f12591")
+  )
+
+  (fp_rect
+    (start -1.38 -3.5)
+    (end 16.62 19)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "9e7d4ed5-4ae3-4e56-bd3a-28e98c1d66de")
+  )
+
+  (pad "1" thru_hole rect
+    (at 15.24 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "b21a745c-da91-4d03-b17a-6e1d0482fee7")
+  )
+
+  (pad "2" thru_hole circle
+    (at 15.24 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "360a8587-959d-49ba-a5a6-8f374b26241e")
+  )
+
+  (pad "3" thru_hole circle
+    (at 15.24 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "e7924085-5db7-4451-bdf6-85c50b0172ca")
+  )
+
+  (pad "4" thru_hole circle
+    (at 15.24 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "80751ed7-fbaa-4518-98e3-1e8ecbd1141e")
+  )
+
+  (pad "5" thru_hole circle
+    (at 15.24 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "235e5fa5-1aa3-424f-a3ba-da0560ef0cc8")
+  )
+
+  (pad "6" thru_hole circle
+    (at 15.24 12.7)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2e09fba7-275a-4781-9ad2-9443414b0f0a")
+  )
+
+  (pad "7" thru_hole circle
+    (at 15.24 15.24)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ba35d0fe-f518-4eb2-bf02-511f17fa3596")
+  )
+
+  (pad "8" thru_hole circle
+    (at 15.24 17.78)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2491915f-8c23-475e-bf16-3f14cfbc4e41")
+  )
+
+  (pad "9" thru_hole circle
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "a0a8736d-c825-4afa-9cd9-2595627fb155")
+  )
+
+  (pad "10" thru_hole circle
+    (at 0 2.54)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8ea51950-c6bf-4de6-98fd-d92fb186d085")
+  )
+
+  (pad "11" thru_hole circle
+    (at 0 5.08)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "eca20595-f8d9-48c7-a855-dafa3aa8c76d")
+  )
+
+  (pad "12" thru_hole circle
+    (at 0 7.62)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "46431035-02da-42bf-9030-37783a9c96a2")
+  )
+
+  (pad "13" thru_hole circle
+    (at 0 10.16)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8f5a1436-2a67-410d-85b5-df98b9d2e502")
+  )
+
+  (pad "14" thru_hole circle
+    (at 0 12.7)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "9c953064-e57b-410d-9c96-54efe5a9b402")
+  )
+
+  (pad "15" thru_hole circle
+    (at 0 15.24)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "d19d832a-5e8b-4578-aca8-862cd74f7107")
+  )
+
+  (pad "16" thru_hole circle
+    (at 0 17.78)
+    (size 1.7 1.7)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2a053823-ee8f-40cd-8369-efc1b16d0161")
+  )
+
+)
