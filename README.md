@@ -1,10 +1,10 @@
-﻿# Mo hinh bai do xe o to tu dong nhieu tang ung dung IoT
+# Automated Multi-Storey Car Parking Model Using IoT
 
-| Thu muc | Noi dung |
+| Folder | Contents |
 |---|---|
-| `backend/` | Backend Node.js + Express + Socket.IO, ket noi PostgreSQL (`npm install`, `npm run migrate`, `npm start`). Sao chep `.env.example` thanh `.env` truoc khi chay. |
-| `database/` | `schema.sql` (13 bang), cac file migration va tai lieu thiet ke CSDL. |
-| `firmware/main_controller/` | ESP32 DevKit V1: 2 DRV8825 (nang ha, xoay) + xi lanh dien, FreeRTOS, poll lenh STORE/RETRIEVE tu backend (PlatformIO). |
-| `firmware/gate_controller/` | ESP32-S3 khoi cong: OV2640, HC-SR04, RC522, servo, LCD I2C (PlatformIO). |
-| `firmware/tools/` | Chuong trinh thu cam bien HC-SR04. |
-| `hardware/` | Ban ve KiCad (so do nguyen ly, PCB, PDF, anh 2D), thu vien linh kien rieng va file Gerber cua mach khoi cong va bo dieu khien chinh. |
+| `backend/` | Node.js + Express + Socket.IO backend connected to PostgreSQL (`npm install`, `npm run migrate`, `npm start`). Copy `.env.example` to `.env` before running. |
+| `database/` | `schema.sql` (13 tables), migration files and database design notes. |
+| `firmware/main_controller/` | ESP32 DevKit V1: two DRV8825 drivers (lift and rotation) plus an electric linear actuator, FreeRTOS, polls STORE/RETRIEVE commands from the backend (PlatformIO). |
+| `firmware/gate_controller/` | ESP32-S3 gate unit: OV2640 camera, HC-SR04, RC522, servo, I2C LCD (PlatformIO). |
+| `firmware/tools/` | HC-SR04 sensor test sketch. |
+| `hardware/` | KiCad designs (schematics, PCB, PDF, 2D renders), custom component library and Gerber files for the gate board and the main controller board. |
